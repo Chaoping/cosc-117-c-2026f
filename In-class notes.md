@@ -100,3 +100,21 @@
     - `a[0]` is the same as `*a`. 
     - `a[i]` is the same as `*(a + i)` . `i` is the index, and is also the offset
 
+- Computer memory:
+  - byte-addressable: each byte has an address (length depends on the architecture, 32-bit system can address about 4 billion bytes)
+
+- Dynamic Memory
+  - allocate memory with function `malloc()`. it is declared in the `stdlib.h` header file.
+
+  - typical use of `malloc()`:
+    ```c
+    int num = 100;
+    int* arr = (int*) malloc(sizeof(int) * num);
+    ```
+
+  - `malloc()` returns a void pointer (`void*`, meaning just the address, without specifying what data type is expected there). We usually cast it to the correct pointer type before assign it to a pointer variable
+
+- Dynamic memory vs automatic memory
+
+  - local variables, including the pointer variable itself, are **automatically** allocated with the function. Automatic memory is allocated on the stack (remember the call stack?) When a function finishes execution, the layer of the stack is popped (removed)
+  - `malloc()` dynamically allocate memory on the heap (far away from the stack). We need to `free()` the memory once we finished using it.
