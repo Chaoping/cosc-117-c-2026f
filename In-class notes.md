@@ -93,7 +93,10 @@
     - When a function is called, memory for local variables (including parameters) is automatically allocated on the STACK. (Known as automatic memory)
     - 
 
-
-
-
+- Pointers:
+  - declare a pointer variable: `int* ptr` or `int *ptr`. The variable `ptr` now can be used to store the address that points to some integer value
+  - `*` is also used as the **de-reference** operator. It means "follow the address, access the value at the address"
+  - if `a` is an array: 
+    - `a[0]` is the same as `*a`. 
+    - `a[i]` is the same as `*(a + i)` . `i` is the index, and is also the offset
 
